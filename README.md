@@ -24,7 +24,7 @@ El sistema gestiona de forma interna las ventas (POS con lógica FEFO), clientes
 
 ### 1. Clonar el repositorio
 ```bash
-git clone <URL_DE_TU_REPOSITORIO_GITHUB>
+git clone <https://github.com/achoqueo/SYAR-SGTC-TiendaCatherines.git>
 cd Trabajo_tiendaC
 ```
 
